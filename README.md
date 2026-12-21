@@ -55,6 +55,11 @@ fun_fact: "I debug distributed systems before I debug my sleep schedule"
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
+
+<p align="center">
+  <img src="./assets/mk-fight-real.svg" alt="Mortal Kombat: Dev vs Bug" width="100%" />
+</p>
+
 </div>
 
 ---
