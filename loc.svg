@@ -2,25 +2,25 @@
   <rect x="0.5" y="0.5" width="494" height="255" rx="6" fill="#0d1117" stroke="#30363d"/>
   <g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
     <text x="25" y="35" fill="#ff5733" font-size="18" font-weight="600">AyushGupta011's Lines of Code</text>
-    <text x="25" y="78" fill="#ff5733" font-size="30" font-weight="700">429,887</text>
+    <text x="25" y="78" fill="#ff5733" font-size="30" font-weight="700">491,866</text>
     <text x="25" y="98" fill="#9eeaf9" font-size="13">lines added</text>
-    <text x="173.33333333333334" y="78" fill="#ff5733" font-size="30" font-weight="700">40,730</text>
+    <text x="173.33333333333334" y="78" fill="#ff5733" font-size="30" font-weight="700">50,156</text>
     <text x="173.33333333333334" y="98" fill="#9eeaf9" font-size="13">lines deleted</text>
-    <text x="321.6666666666667" y="78" fill="#ff5733" font-size="30" font-weight="700">389,157</text>
+    <text x="321.6666666666667" y="78" fill="#ff5733" font-size="30" font-weight="700">441,710</text>
     <text x="321.6666666666667" y="98" fill="#9eeaf9" font-size="13">net lines</text>
-    <text x="25" y="120" fill="#6e7681" font-size="11">49 repos · updated 2026-12-28</text>
+    <text x="25" y="120" fill="#6e7681" font-size="11">50 repos · updated 2026-12-29</text>
     <clipPath id="bar"><rect x="25" y="134" width="445" height="8" rx="4"/></clipPath>
-    <g clip-path="url(#bar)"><rect x="25" y="134" width="445" height="8" fill="#30363d"/><rect x="25.00" y="134" width="265.23" height="8" fill="#3572A5"/><rect x="290.23" y="134" width="86.56" height="8" fill="#f1e05a"/><rect x="376.80" y="134" width="63.79" height="8" fill="#3178c6"/><rect x="440.59" y="134" width="19.58" height="8" fill="#563d7c"/><rect x="460.16" y="134" width="6.91" height="8" fill="#e34c26"/><rect x="467.08" y="134" width="1.11" height="8" fill="#DA5B0B"/><rect x="468.19" y="134" width="1.81" height="8" fill="#8b949e"/></g>
+    <g clip-path="url(#bar)"><rect x="25" y="134" width="445" height="8" fill="#30363d"/><rect x="25.00" y="134" width="233.02" height="8" fill="#3572A5"/><rect x="258.02" y="134" width="106.72" height="8" fill="#3178c6"/><rect x="364.75" y="134" width="75.65" height="8" fill="#f1e05a"/><rect x="440.39" y="134" width="21.10" height="8" fill="#563d7c"/><rect x="461.50" y="134" width="5.98" height="8" fill="#e34c26"/><rect x="467.47" y="134" width="0.96" height="8" fill="#DA5B0B"/><rect x="468.43" y="134" width="1.57" height="8" fill="#8b949e"/></g>
     <circle cx="30" cy="166" r="5" fill="#3572A5"/>
-    <text x="41" y="170" fill="#9eeaf9" font-size="12">Python 59.6%</text>
-    <circle cx="255" cy="166" r="5" fill="#f1e05a"/>
-    <text x="266" y="170" fill="#9eeaf9" font-size="12">JavaScript 19.5%</text>
-    <circle cx="30" cy="188" r="5" fill="#3178c6"/>
-    <text x="41" y="192" fill="#9eeaf9" font-size="12">TypeScript 14.3%</text>
+    <text x="41" y="170" fill="#9eeaf9" font-size="12">Python 52.4%</text>
+    <circle cx="255" cy="166" r="5" fill="#3178c6"/>
+    <text x="266" y="170" fill="#9eeaf9" font-size="12">TypeScript 24.0%</text>
+    <circle cx="30" cy="188" r="5" fill="#f1e05a"/>
+    <text x="41" y="192" fill="#9eeaf9" font-size="12">JavaScript 17.0%</text>
     <circle cx="255" cy="188" r="5" fill="#563d7c"/>
-    <text x="266" y="192" fill="#9eeaf9" font-size="12">CSS 4.4%</text>
+    <text x="266" y="192" fill="#9eeaf9" font-size="12">CSS 4.7%</text>
     <circle cx="30" cy="210" r="5" fill="#e34c26"/>
-    <text x="41" y="214" fill="#9eeaf9" font-size="12">HTML 1.6%</text>
+    <text x="41" y="214" fill="#9eeaf9" font-size="12">HTML 1.3%</text>
     <circle cx="255" cy="210" r="5" fill="#DA5B0B"/>
     <text x="266" y="214" fill="#9eeaf9" font-size="12">Jupyter Notebook 0.2%</text>
     <circle cx="30" cy="232" r="5" fill="#8b949e"/>
